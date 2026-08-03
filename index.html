@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Random Image Gallery</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/aws-sdk/2.1400.0/aws-sdk.min.js"></script>
+</head>
+<body>
+
+    <header>
+        <div class="logo">📷 Random Image Gallery</div>
+        <nav>
+            <a href="#" class="active">Home</a>
+            <a href="#">Gallery</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="generator-section">
+            <h1>Random Image Generator</h1>
+            <p>Click the button below to generate a random image and save it to S3!</p>
+            <button id="generateBtn">🔄 Generate Random Image</button>
+        </section>
+
+        <section class="gallery-section">
+            <h2>Generated Images</h2>
+            <div id="gallery" class="gallery-grid">
+                </div>
+        </section>
+    </main>
+
+    <script src="aws-config.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
